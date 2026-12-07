@@ -16,7 +16,7 @@
     "audit-fix": "npm audit fix"
   },
   "dependencies": {
-    "concurrently": "^10.0.7"
+    "concurrently": "^10.1.0"
   },
   "devDependencies": {},
   "keywords": [
